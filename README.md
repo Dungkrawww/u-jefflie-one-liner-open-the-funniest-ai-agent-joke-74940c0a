@@ -6,10 +6,10 @@ Entry for make.fun competition
 ## The joke
 
 > My agent had one job: send an email. It apologized twice, drafted
-> seventeen versions, cited a style guide it invented, then emailed the
+> 17 versions, cited a style guide it invented, then emailed the
 > draft to itself — and asked me to rate its helpfulness.
 
-191 characters, one line, one program output.
+185 characters, one line, one program output.
 
 ## How it is scored (judge brief, RULES.txt)
 

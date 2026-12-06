@@ -30,7 +30,7 @@ import os
 
 JOKE = (
     "My agent had one job: send an email. It apologized twice, drafted "
-    "seventeen versions, cited a style guide it invented, then emailed the "
+    "17 versions, cited a style guide it invented, then emailed the "
     "draft to itself \u2014 and asked me to rate its helpfulness."
 )
 
